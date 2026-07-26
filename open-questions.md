@@ -97,3 +97,53 @@ The current version provisionally states or implies that Vijogsu Craft can provi
 - Site visits and installation support across the listed service areas.
 
 These claims should be reviewed and made more specific after capability confirmation.
+
+
+## Phase 4: Production and verification
+
+### Lead handling
+- Who receives Netlify form email notifications?
+- What response-time expectation can be published?
+- Should enquiries be copied into a CRM, spreadsheet or email label?
+- Maximum acceptable attachment size and preferred file formats.
+- Whether WhatsApp, phone or email should be the default follow-up channel.
+
+### Analytics and consent
+- Google Analytics 4 measurement ID.
+- Microsoft Clarity project ID.
+- Whether a cookie-consent banner is required before analytics scripts load.
+- Google Search Console verification method.
+- Final conversion-event naming and reporting owner.
+
+### Project case studies
+The five initial project pages are provisional placeholders. Confirm for each:
+- Client permission to publish.
+- Exact location and client category.
+- Project date and duration.
+- Measured quantities or component count.
+- Material, profile, glass, hardware or material-grade specifications.
+- Verified challenge, solution and outcome.
+- Before, during and after photographs.
+- Whether client name and logo may be shown.
+
+### Infrastructure page
+- Workshop address and usable workshop area.
+- Machine list with make, model, year and condition.
+- Machine travel, chuck, spindle, table and load capacities.
+- Maximum part dimensions and weights.
+- Welding, cutting, bending and handling equipment.
+- Whether factory and workshop visits are permitted.
+
+### Quality and inspection page
+- Inspection instruments and calibration status.
+- Standard in-process and final inspection records.
+- Material-certificate availability.
+- Traceability practices.
+- Quality certifications, if any.
+- Standard warranty, defect and rework process.
+
+### Legal pages
+- Review Privacy Policy and Website Terms with a qualified adviser.
+- Confirm legal entity registered address and grievance contact.
+- Confirm data-retention period for enquiries and attachments.
+- Confirm whether subcontractors or execution partners receive customer information.

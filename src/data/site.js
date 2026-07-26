@@ -8,7 +8,9 @@ export const site = {
   gst: '27AAGCV5617B1ZG',
   established: '2018',
   address: 'E-12, Triveni CHS, Near Sai Baba Plaza, Sector 15, Airoli, Navi Mumbai, Maharashtra 400708',
-  googleBusiness: 'https://share.google/034WkInhw2xuCQsp3'
+  googleBusiness: 'https://share.google/034WkInhw2xuCQsp3',
+  gaMeasurementId: import.meta.env.PUBLIC_GA_MEASUREMENT_ID || '',
+  clarityProjectId: import.meta.env.PUBLIC_CLARITY_PROJECT_ID || ''
 };
 
 export const nav = [
@@ -18,5 +20,6 @@ export const nav = [
   { label: 'Problems We Solve', href: '/problems/' },
   { label: 'Industries', href: '/industries/' },
   { label: 'Projects', href: '/projects/' },
-  { label: 'About', href: '/about/' }
+  { label: 'About', href: '/about/' },
+  { label: 'Contact', href: '/contact/' }
 ];

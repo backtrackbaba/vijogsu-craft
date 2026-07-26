@@ -1,0 +1,7 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site } from '../data/site.js';
+---
+<BaseLayout title="Thank You | Vijogsu Craft" description="Your enquiry has been submitted to Vijogsu Craft." canonical="https://vijogsucraft.com/thank-you/">
+<section class="section"><div class="container narrow center"><div class="eyebrow"><span></span>Enquiry received</div><h1>Thank you. We have received your requirement.</h1><p>Our team will review the submitted details. For an urgent requirement or to send additional photographs, drawings or videos, continue on WhatsApp.</p><div class="hero-actions center-actions"><a class="btn btn-whatsapp" href={`https://wa.me/${site.phone}?text=${encodeURIComponent('Hello Vijogsu Craft, I have submitted a quotation request on the website and want to share additional details.')}`}>Continue on WhatsApp</a><a class="btn btn-ghost" href="/">Return home</a></div></div></section>
+</BaseLayout>

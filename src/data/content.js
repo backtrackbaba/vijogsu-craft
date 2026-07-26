@@ -46,3 +46,72 @@ export const areas = [
   { slug:'navi-mumbai', name:'Navi Mumbai', context:'End-to-end fenestration, CNC and fabrication solutions across Navi Mumbai and the TTC industrial belt.' },
   { slug:'mumbai', name:'Mumbai', context:'Commercial fenestration, architectural work and project-based CNC and fabrication support across Mumbai.' }
 ];
+
+
+export const projects = [
+  {
+    slug:'commercial-window-package-airoli',
+    title:'Commercial Aluminium Window Package in Airoli',
+    location:'Airoli, Navi Mumbai',
+    industry:'Builders & Developers',
+    services:['Aluminium Windows','Installation Coordination'],
+    image:'/assets/about.jpg',
+    summary:'A coordinated aluminium window package planned for consistent appearance, weather protection and phased site installation.',
+    challenge:'The project required repeatable window configurations, site measurement coordination and staged delivery aligned with civil readiness.',
+    solution:'Vijogsu Craft reviewed opening conditions, standardised practical configurations and planned fabrication and installation in manageable phases.',
+    outcome:'A consistent fenestration package with a single point of coordination for measurement, fabrication, delivery and installation.',
+    featured:true
+  },
+  {
+    slug:'office-glass-partitions-navi-mumbai',
+    title:'Office Glass Partition Fit-out in Navi Mumbai',
+    location:'Navi Mumbai',
+    industry:'Offices & Commercial Spaces',
+    services:['Office Glass Partitions','Aluminium Doors'],
+    image:'/assets/about.jpg',
+    summary:'Slim aluminium and glass partitions for cabins and meeting spaces while retaining daylight and visual openness.',
+    challenge:'The office needed additional private rooms without making the floorplate feel smaller or disrupting ongoing operations for long.',
+    solution:'A modular glass-partition approach was proposed with coordinated door locations, frosted privacy bands and an installation sequence designed to limit disruption.',
+    outcome:'Better space utilisation, improved privacy and a clean corporate finish that remains adaptable for future changes.',
+    featured:true
+  },
+  {
+    slug:'acp-facade-upgrade-mumbai',
+    title:'ACP Façade Upgrade for a Commercial Entrance',
+    location:'Mumbai',
+    industry:'Offices & Commercial Spaces',
+    services:['ACP Cladding','Custom Metal Fabrication'],
+    image:'/assets/acp.jpg',
+    summary:'A refreshed commercial entrance using fabricated support framing and aluminium composite panel cladding.',
+    challenge:'The existing frontage appeared dated and had uneven surfaces that complicated a clean panel layout.',
+    solution:'A new supporting subframe and coordinated ACP module layout were used to create a straighter, more contemporary elevation.',
+    outcome:'A sharper entrance identity with maintainable modular panels and concealed support work.',
+    featured:true
+  },
+  {
+    slug:'obsolete-component-development-rabale',
+    title:'Development of an Obsolete Machine Component',
+    location:'Rabale MIDC',
+    industry:'Factories & Industrial Units',
+    services:['Component Development','CNC Turning'],
+    image:'/assets/factory.jpg',
+    summary:'Sample-led development of a replacement machine component where the original spare was unavailable within the required timeline.',
+    challenge:'The maintenance team had a worn sample but incomplete drawings and needed a locally manufacturable replacement.',
+    solution:'The sample was studied, critical dimensions were identified, a prototype was produced and the component details were retained for repeat requirements.',
+    outcome:'Reduced dependence on an unavailable original spare and a documented route for future replacements.',
+    featured:true
+  },
+  {
+    slug:'custom-fabricated-assembly-mahape',
+    title:'Custom Fabricated Industrial Assembly in Mahape',
+    location:'Mahape, Navi Mumbai',
+    industry:'Procurement Teams',
+    services:['Custom Metal Fabrication','Sheet Metal Fabrication'],
+    image:'/assets/factory.jpg',
+    summary:'A drawing-led fabricated assembly combining cut, formed and welded components with coordinated finishing.',
+    challenge:'The buyer needed one vendor to coordinate multiple fabrication steps and deliver an assembly ready for installation.',
+    solution:'Material, fabrication sequence, welding access and finishing requirements were reviewed together before production.',
+    outcome:'Simplified procurement and a completed assembly supplied through a single accountable workflow.',
+    featured:true
+  }
+];

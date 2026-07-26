@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+---
+<BaseLayout title="Request a Fenestration, CNC or Fabrication Quote | Vijogsu Craft" description="Share project details, drawings, photographs, quantities and timelines with Vijogsu Craft for a fenestration, CNC machining or fabrication quotation.">
+<PageHero eyebrow="Request a quote" title="Give us enough context to start a useful technical discussion." description="Share the project location, drawings, photographs, quantities and desired timeline. Our team can continue the discussion by phone, email or WhatsApp." image="/assets/factory.jpg" chips={['Fenestration','CNC machining','Fabrication','Site visits']} />
+<section class="section" id="details"><div class="container content-layout"><article class="prose"><h2>Quotation request</h2><p>The form is designed for builders, offices, factories and procurement teams. Attach a BOQ, drawing or photograph when available.</p><QuoteForm source="Dedicated request-a-quote page" /></article><aside class="sidebar"><div class="sidebar-card dark"><h3>Prefer WhatsApp?</h3><p>Complete the form and use “Send details on WhatsApp” to create a structured message. Attach files after WhatsApp opens.</p></div><div class="sidebar-card"><h3>Helpful information</h3><ul><li>Project or delivery location</li><li>Approximate sizes and quantities</li><li>Material or finish preference</li><li>Drawing, sample or site photographs</li><li>Required completion date</li></ul></div></aside></div></section>
+</BaseLayout>

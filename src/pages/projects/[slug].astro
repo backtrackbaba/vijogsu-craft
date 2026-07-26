@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTA from '../../components/CTA.astro';
+import { projects } from '../../data/content.js';
+export function getStaticPaths(){ return projects.map(project => ({ params:{slug:project.slug}, props:{project} })); }
+const { project } = Astro.props;
+const title = `${project.title} | Vijogsu Craft Project`;
+const description = `${project.summary} Project in ${project.location}.`;
+---
+<BaseLayout {title} {description} image={project.image} schema={[{'@context':'https://schema.org','@type':'CreativeWork',name:project.title,description:project.summary,locationCreated:project.location,creator:{'@type':'Organization',name:'Vijogsu Craft Pvt. Ltd.'}}]}>
+<PageHero eyebrow={`${project.industry} · ${project.location}`} title={project.title} description={project.summary} image={project.image} chips={project.services} />
+<section class="section" id="details"><div class="container content-layout"><article class="prose"><h2>The requirement</h2><p>{project.challenge}</p><h2>The proposed solution</h2><p>{project.solution}</p><h2>Project outcome</h2><p>{project.outcome}</p><h2>Services involved</h2><div class="chip-row">{project.services.map(service=><span class="chip">{service}</span>)}</div><div class="notice"><strong>Project information notice</strong><p>This case study currently uses provisional descriptive content and available placeholder photography. Client name, measurements, material specifications, timelines and performance outcomes should be replaced with verified project records.</p></div></article><aside class="sidebar"><div class="sidebar-card dark"><h3>Planning a similar project?</h3><p>Share the project location, drawing, photograph or sample for an initial discussion.</p><a class="btn btn-whatsapp full" href="/request-a-quote/">Request a quote</a></div><div class="sidebar-card"><h3>Project details</h3><p><strong>Location</strong><br/>{project.location}</p><p><strong>Industry</strong><br/>{project.industry}</p></div></aside></div></section>
+<CTA title="Discuss a similar requirement" message={`Hello Vijogsu Craft, I am interested in a project similar to: ${project.title}.`} />
+</BaseLayout>
