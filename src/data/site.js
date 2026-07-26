@@ -7,8 +7,8 @@ export const site = {
   email: 'vijogsucraftpvtltd@gmail.com',
   gst: '27AAGCV5617B1ZG',
   established: '2018',
-  address: 'E-12, Triveni CHS, Near Sai Baba Plaza, Sector 15, Airoli, Navi Mumbai, Maharashtra 400708',
-  googleBusiness: 'https://share.google/034WkInhw2xuCQsp3',
+  address: 'PAP R-603, Above Galaxy Sivtek, Opp Sea Saga Fish Company, Rabale, MIDC, 400701',
+  googleBusiness: 'https://maps.app.goo.gl/QYABHjpHSCKWGSrS9',
   gaMeasurementId: import.meta.env.PUBLIC_GA_MEASUREMENT_ID || '',
   clarityProjectId: import.meta.env.PUBLIC_CLARITY_PROJECT_ID || ''
 };

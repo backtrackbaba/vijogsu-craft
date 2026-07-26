@@ -9,7 +9,7 @@ const { title, description, image='/assets/about.jpg', canonical, schema=[] } = 
 const canonicalUrl = canonical || new URL(Astro.url.pathname, site.url).toString();
 const schemas = [{
   '@context':'https://schema.org','@type':'LocalBusiness',name:site.name,url:site.url,telephone:`+${site.phone}`,email:site.email,taxID:site.gst,foundingDate:site.established,
-  address:{'@type':'PostalAddress',streetAddress:'E-12, Triveni CHS, Near Sai Baba Plaza, Sector 15',addressLocality:'Airoli',addressRegion:'Maharashtra',postalCode:'400708',addressCountry:'IN'},
+  address:{'@type':'PostalAddress',streetAddress:'PAP R-603, Above Galaxy Sivtek, Opp Sea Saga Fish Company',addressLocality:'Rabale MIDC',addressRegion:'Maharashtra',postalCode:'400701',addressCountry:'IN'},
   areaServed:['Mumbai','Navi Mumbai','Thane'],sameAs:[site.googleBusiness]
 }, ...schema];
 ---

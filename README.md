@@ -57,3 +57,11 @@ PUBLIC_CLARITY_PROJECT_ID=xxxxxxxxxx
 ```
 
 Netlify Forms should detect the `quote-request` form during deployment. Confirm it under **Forms** after the first production build. Configure form notifications in the Netlify dashboard.
+
+
+## Latest UI and business-information updates
+
+- Homepage hero top spacing aligned with internal page heroes.
+- WhatsApp SVG icon added to WhatsApp buttons and the floating mobile action.
+- Business address updated to PAP R-603, Rabale MIDC, 400701.
+- Google Maps link updated to the supplied location.
