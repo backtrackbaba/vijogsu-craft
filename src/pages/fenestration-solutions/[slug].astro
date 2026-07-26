@@ -1,0 +1,6 @@
+---
+import ServiceTemplate from '../../components/ServiceTemplate.astro';import { fenestrationServices } from '../../data/content.js';
+export function getStaticPaths(){return fenestrationServices.map(item=>({params:{slug:item.slug},props:{item}}));}
+const { item }=Astro.props;const related=fenestrationServices.filter(x=>x.slug!==item.slug).slice(0,4).map(x=>({title:x.title,href:`/fenestration-solutions/${x.slug}/`}));
+---
+<ServiceTemplate {item} category="Fenestration solutions" {related} />

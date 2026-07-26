@@ -1,0 +1,12 @@
+---
+import { site } from '../data/site.js';
+---
+<footer>
+  <div class="container footer-grid">
+    <div><img class="footer-logo" src="/assets/logo.png" alt="Vijogsu Craft" /><p>Fenestration, CNC machining and custom fabrication for Mumbai, Navi Mumbai and nearby areas.</p></div>
+    <div><h4>Solutions</h4><a href="/fenestration-solutions/">Fenestration</a><a href="/cnc-machining/">CNC Machining</a><a href="/fabrication/">Fabrication</a><a href="/problems/">Problems We Solve</a></div>
+    <div><h4>Company</h4><a href="/about/">About</a><a href="/industries/">Industries</a><a href="/projects/">Projects</a><a href="/service-areas/">Service Areas</a><a href="/contact/">Contact</a></div>
+    <div><h4>Contact</h4><a href={`tel:+${site.phone}`}>{site.phoneDisplay}</a><a href={`mailto:${site.email}`}>{site.email}</a><span>{site.address}</span><span>GST: {site.gst}</span></div>
+  </div>
+  <div class="container footer-bottom"><span>© {new Date().getFullYear()} Vijogsu Craft Pvt. Ltd.</span><span>Established 2018 · Mumbai Metropolitan Region</span></div>
+</footer>

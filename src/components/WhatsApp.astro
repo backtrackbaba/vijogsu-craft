@@ -1,0 +1,5 @@
+---
+import { site } from '../data/site.js';
+const message = encodeURIComponent(`Hello Vijogsu Craft, I am viewing ${Astro.url.pathname} and would like to discuss a requirement.`);
+---
+<a class="floating-wa" href={`https://wa.me/${site.phone}?text=${message}`} target="_blank" rel="noopener" aria-label="Discuss your requirement on WhatsApp">WA</a>

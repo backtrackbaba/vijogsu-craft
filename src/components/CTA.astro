@@ -1,0 +1,5 @@
+---
+import { site } from '../data/site.js';
+const { title='Share your requirement with our team', text='Send a drawing, sample, photograph, BOQ or project brief on WhatsApp for an initial discussion.', message='Hello Vijogsu Craft, I would like to discuss a requirement.' } = Astro.props;
+---
+<section class="section compact" id="enquire"><div class="container"><div class="cta-band"><div><h2>{title}</h2><p>{text}</p></div><a class="btn btn-whatsapp" target="_blank" rel="noopener" href={`https://wa.me/${site.phone}?text=${encodeURIComponent(message)}`}>Start WhatsApp Enquiry</a></div></div></section>

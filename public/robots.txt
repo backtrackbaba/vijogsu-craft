@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vijogsucraft.com/sitemap-index.xml

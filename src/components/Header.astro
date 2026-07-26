@@ -1,0 +1,13 @@
+---
+import { nav, site } from '../data/site.js';
+---
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="Vijogsu Craft home">
+      <picture><source media="(max-width:720px)" srcset="/assets/gear-symbol.png" /><img src="/assets/logo.png" alt="Vijogsu Craft Pvt. Ltd." /></picture>
+    </a>
+    <button class="menu-toggle" data-menu-toggle aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" data-nav aria-label="Primary navigation">{nav.map((item)=><a href={item.href}>{item.label}</a>)}</nav>
+    <a class="btn btn-primary header-cta" href={`https://wa.me/${site.phone}?text=Hello%20Vijogsu%20Craft%2C%20I%20would%20like%20to%20discuss%20a%20requirement.`}>Get a Quote</a>
+  </div>
+</header>

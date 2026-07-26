@@ -1,24 +1,35 @@
-# Vijogsu Craft Website — Phase 2
+# Vijogsu Craft Website
 
-A Netlify-ready static website for `vijogsucraft.com`.
+Astro-based, static, SEO-focused website for `vijogsucraft.com`.
 
-## Included pages
-- Homepage
-- Aluminium Windows service page
-- Rainwater Leakage problem/solution page
-- Builders & Developers industry page
-- Airoli service-area page
-- Custom 404 page
+## Local development
 
-## SEO and deployment
-- Canonical URLs use `https://vijogsucraft.com`
-- `sitemap.xml` and `robots.txt` included
-- Schema.org structured data on each page
-- `netlify.toml` redirects `www` to the apex domain and adds baseline security headers
-- Responsive full-logo/gear-symbol header behavior retained
+```bash
+npm install
+npm run dev
+```
 
-## Netlify deployment
-Upload the folder or connect it to a Git repository. No build command is needed; publish directory is `.`. Add both `vijogsucraft.com` and `www.vijogsucraft.com` in Netlify domain settings, with the apex domain set as primary.
+## Production build
 
-## Before launch
-Confirm the postal address, email, machinery/capability details, real project images and Google Business link. Add analytics only after selecting the preferred analytics platform.
+```bash
+npm run build
+```
+
+The generated site is written to `dist/`.
+
+## Netlify
+
+The repository includes `netlify.toml`:
+
+- Build command: `npm run build`
+- Publish directory: `dist`
+- Canonical domain: `https://vijogsucraft.com`
+- `www` redirects to the apex domain
+
+## Content model
+
+Most service, problem, industry and location pages are generated from `src/data/content.js`. Shared business details and navigation are in `src/data/site.js`.
+
+## Important
+
+Review `open-questions.md` before final launch. It records technical details and claims that still need verification.

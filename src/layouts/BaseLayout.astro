@@ -1,0 +1,46 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import WhatsApp from '../components/WhatsApp.astro';
+import { site } from '../data/site.js';
+import '../styles/global.css';
+const { title, description, image='/assets/about.jpg', canonical, schema=[] } = Astro.props;
+const canonicalUrl = canonical || new URL(Astro.url.pathname, site.url).toString();
+const schemas = [{
+  '@context':'https://schema.org','@type':'LocalBusiness',name:site.name,url:site.url,telephone:`+${site.phone}`,email:site.email,taxID:site.gst,foundingDate:site.established,
+  address:{'@type':'PostalAddress',streetAddress:'E-12, Triveni CHS, Near Sai Baba Plaza, Sector 15',addressLocality:'Airoli',addressRegion:'Maharashtra',postalCode:'400708',addressCountry:'IN'},
+  areaServed:['Mumbai','Navi Mumbai','Thane'],sameAs:[site.googleBusiness]
+}, ...schema];
+---
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonicalUrl} />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:image" content={new URL(image, site.url).toString()} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/gear-symbol.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  {schemas.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)}></script>)}
+</head>
+<body>
+  <Header />
+  <main><slot /></main>
+  <Footer />
+  <WhatsApp />
+  <script is:inline>
+    const toggle=document.querySelector('[data-menu-toggle]');
+    const nav=document.querySelector('[data-nav]');
+    toggle?.addEventListener('click',()=>{ const open=nav.classList.toggle('open'); toggle.setAttribute('aria-expanded',String(open)); });
+  </script>
+</body>
+</html>

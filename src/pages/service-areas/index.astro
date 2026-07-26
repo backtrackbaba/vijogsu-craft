@@ -1,0 +1,4 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';import PageHero from '../../components/PageHero.astro';import { areas } from '../../data/content.js';
+---
+<BaseLayout title="Service Areas in Mumbai & Navi Mumbai | Vijogsu Craft" description="Fenestration, CNC machining and fabrication services across Airoli, Rabale, Ghansoli, Mahape, Vashi, Thane, Mulund, Navi Mumbai and Mumbai."><PageHero eyebrow="Local service coverage" title="Local coordination across Mumbai, Navi Mumbai and nearby industrial areas." description="Site visits, technical discussions, measurements, deliveries and installation support are planned according to project location and scope." image="/assets/acp.jpg" /><section class="section"><div class="container"><div class="listing-grid">{areas.map((a)=><article class="card"><h2>{a.name}</h2><p>{a.context}</p><a href={`/service-areas/${a.slug}/`}>View local services →</a></article>)}</div></div></section></BaseLayout>

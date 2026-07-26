@@ -1,0 +1,4 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';import PageHero from '../../components/PageHero.astro';import { industries } from '../../data/content.js';
+---
+<BaseLayout title="Industries Served | Vijogsu Craft Mumbai & Navi Mumbai" description="Fenestration, CNC machining and fabrication solutions for builders, offices, factories and procurement teams."><PageHero eyebrow="Industries served" title="Capabilities organised around how your team buys and executes work." description="Different customers need different workflows—from project scheduling and mock-ups to urgent component development and repeat procurement." image="/assets/factory.jpg" /><section class="section"><div class="container"><div class="card-grid">{industries.map((i)=><article class="card"><h2>{i.title}</h2><p>{i.summary}</p><a href={`/industries/${i.slug}/`}>View industry solutions →</a></article>)}</div></div></section></BaseLayout>

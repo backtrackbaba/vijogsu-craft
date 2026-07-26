@@ -1,5 +1,12 @@
 [build]
-  publish = "."
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "https://www.vijogsucraft.com/*"
+  to = "https://vijogsucraft.com/:splat"
+  status = 301
+  force = true
 
 [[headers]]
   for = "/*"
@@ -8,9 +15,3 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
-
-[[redirects]]
-  from = "https://www.vijogsucraft.com/*"
-  to = "https://vijogsucraft.com/:splat"
-  status = 301
-  force = true

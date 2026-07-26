@@ -1,0 +1,4 @@
+---
+const { eyebrow, title, description, image='/assets/about.jpg', chips=[] } = Astro.props;
+---
+<section class="page-hero"><div class="container page-hero-grid"><div><div class="eyebrow"><span></span>{eyebrow}</div><h1>{title}</h1><p>{description}</p><div class="hero-actions"><a class="btn btn-whatsapp" href="#enquire">Discuss on WhatsApp</a><a class="btn btn-ghost" href="#details">Explore details</a></div>{chips.length>0 && <div class="chip-row">{chips.map((chip)=><span class="chip">{chip}</span>)}</div>}</div><div class="page-hero-media"><img src={image} alt={title} /></div></div></section>
